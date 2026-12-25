@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一麻花mv_九一麻花mv最新作品_九一麻花mv官方站点</title>
+<meta name="description" content="九一麻花mv官方站点，专注原创音乐影像与城市叙事短片，提供作品合集、制作解析、创作团队介绍与最新资讯。">
+<meta name="theme-color" content="#33209a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "九一麻花mv",
+      "description": "九一麻花mv 是专注原创音乐影像、城市叙事短片与现场记录的影像厂牌。",
+      "slogan": "用影像放大每一段旋律"
+    },
+    {
+      "@type": "WebSite",
+      "name": "九一麻花mv 官方站点",
+      "description": "九一麻花mv 最新作品合集、制作解析与创作团队资讯。",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --primary:#4a2fd1;
+  --primary-dark:#33209a;
+  --accent:#ff6a3d;
+  --ink:#15182b;
+  --body:#454b63;
+  --muted:#7b819a;
+  --bg:#f6f6fb;
+  --card:#ffffff;
+  --line:#e4e6f0;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  color:var(--body);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{color:var(--ink);line-height:1.32;margin:0 0 .6em;font-weight:800}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.logo{
+  font-size:1.3rem;font-weight:900;letter-spacing:.01em;
+  background:linear-gradient(120deg,var(--primary-dark),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.main-nav ul{display:flex;align-items:center;gap:.4rem}
+.main-nav a{
+  display:inline-block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--body);font-weight:600;
+  transition:color .2s,background .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--primary);background:#efedfd}
+.nav-toggle{
+  display:none;flex-direction:column;justify-content:space-between;
+  width:44px;height:40px;padding:9px 8px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;cursor:pointer;
+}
+.nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b1740 0%,var(--primary-dark) 52%,#6a4be8 100%);
+  color:#e9e7ff;padding:clamp(3.5rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;top:-30%;right:-10%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,106,61,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-size:.82rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin:0 0 1rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+.hero .eyebrow{color:#ffb199}
+.hero .eyebrow::before{background:#ffb199}
+.hero h1{
+  color:#fff;font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:-.01em;
+  max-width:20em;margin-bottom:1rem;
+}
+.hero .lead{max-width:46rem;color:#cdc8f3;font-size:clamp(1rem,1.5vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.btn{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#221000;box-shadow:0 10px 22px rgba(255,106,61,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 28px rgba(255,106,61,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  margin-top:2.6rem;max-width:36rem;
+}
+.hero-stats li{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.9rem 1.1rem;
+}
+.hero-stats strong{display:block;font-size:1.65rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c2bdee}
+
+/* Sections */
+.section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{margin-bottom:2.4rem;max-width:52rem}
+.section-head p.eyebrow{color:var(--primary)}
+.section-head p.eyebrow::before{background:var(--primary)}
+.section-head .sub{margin:0;color:var(--muted)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.about-media{margin:0;border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px rgba(21,24,43,.09)}
+.about-media img{aspect-ratio:4/3;object-fit:cover}
+.about-media figcaption{font-size:.85rem;color:var(--muted);padding:.8rem 1.1rem;border-top:1px solid var(--line)}
+.about-text h3{margin-top:1.6rem}
+.about-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.7rem;
+}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.72em;width:8px;height:8px;
+  background:var(--primary);border-radius:50%;
+}
+.about-list strong{color:var(--ink)}
+
+/* Works */
+.works-bar{
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;
+  justify-content:space-between;margin-bottom:1.8rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem}
+.filter-tab{
+  padding:.5rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--body);font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.filter-tab:hover{border-color:var(--primary);color:var(--primary)}
+.filter-tab.is-active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(74,47,209,.28)}
+.search-field{flex:1 1 240px;max-width:340px}
+.search-field input{
+  width:100%;padding:.62rem 1.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  font-family:inherit;transition:border-color .2s,box-shadow .2s;
+}
+.search-field input::placeholder{color:#a6abc0}
+.search-field input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(74,47,209,.15)}
+
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(21,24,43,.13);border-color:#d6d3f7}
+.work-thumb{overflow:hidden;background:#e9e8f7}
+.work-thumb img{aspect-ratio:10/7;object-fit:cover;transition:transform .55s ease}
+.work-card:hover .work-thumb img{transform:scale(1.07)}
+.work-body{padding:1.15rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.04em;
+  color:var(--primary-dark);background:#edeafd;border-radius:999px;padding:.18rem .7rem;margin-bottom:.7rem;
+}
+.work-body h3{margin-bottom:.45rem;font-size:1.1rem}
+.work-body p{font-size:.92rem;color:var(--muted);margin-bottom:1.1rem}
+.work-actions{display:flex;gap:.6rem;margin-top:auto}
+.like-btn,.fav-btn{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfbfe;color:var(--body);font-size:.85rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.is-on{background:#fff1ec;border-color:var(--accent);color:#c53d15}
+.fav-btn.is-on{background:#eeeafd;border-color:var(--primary);color:var(--primary)}
+.work-card.is-hidden{display:none}
+.empty-tip{
+  margin-top:1.5rem;padding:1.4rem;border-radius:14px;background:#fff;border:1px dashed #d6d8e6;
+  text-align:center;color:var(--muted);font-size:.95rem;
+}
+
+/* Making */
+.making{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.step{
+  background:var(--bg);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  border:1px solid var(--line);transition:transform .3s,box-shadow .3s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(21,24,43,.1)}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:12px;margin-bottom:.85rem;
+  background:linear-gradient(135deg,var(--primary),#7d63f0);color:#fff;font-weight:800;font-size:.95rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Crew */
+.crew-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem}
+.crew-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;text-align:center;
+  transition:transform .3s,box-shadow .3s;
+}
+.crew-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(21,24,43,.12)}
+.crew-card img{
+  width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .9rem;
+  border:3px solid #edeafd;
+}
+.crew-card h3{margin-bottom:.25rem;font-size:1.05rem}
+.crew-role{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.06em;margin-bottom:.6rem}
+.crew-card p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* News */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem;
+  transition:border-color .25s,box-shadow .25s,transform .25s;
+}
+.news-item:hover{border-color:#d6d3f7;box-shadow:0 14px 30px rgba(21,24,43,.09);transform:translateX(4px)}
+.news-date{font-size:.86rem;font-weight:700;color:var(--primary);letter-spacing:.03em;padding-top:.25rem}
+.news-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.85rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.faq-item.open{border-color:#d6d3f7;box-shadow:0 14px 30px rgba(21,24,43,.08)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.1rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";font-size:1.35rem;font-weight:400;color:var(--primary);
+  line-height:1;transition:transform .25s;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a-inner{padding:0 1.3rem 1.2rem;font-size:.93rem;color:var(--muted);margin:0}
+
+/* Footer */
+.site-footer{
+  background:#161430;color:#c3c0dc;padding:3.2rem 0 2rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer .logo{font-size:1.25rem;background:linear-gradient(120deg,#b9a8ff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.footer-about p{font-size:.92rem;color:#a7a3c6;max-width:32rem}
+.footer-col h3{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.9rem}
+.footer-col li{margin-bottom:.5rem}
+.footer-col a{font-size:.92rem;color:#a7a3c6;transition:color .2s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  font-size:.86rem;color:#8f8bb0;
+}
+.copy-btn{
+  padding:.5rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  background:transparent;color:#e6e3ff;font-size:.86rem;font-family:inherit;
+  cursor:pointer;transition:background .2s,border-color .2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,18px);
+  background:#1f1c3d;color:#fff;padding:.72rem 1.35rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 16px 34px rgba(0,0,0,.28);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.15rem;line-height:1;
+  box-shadow:0 12px 26px rgba(74,47,209,.38);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .footer-about{grid-column:1 / -1}
+}
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:72px;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 22px 44px rgba(21,24,43,.14);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 1.1rem 1rem}
+  .main-nav a{display:block;padding:.78rem .2rem;border-bottom:1px solid var(--line);border-radius:0}
+  .main-nav li:last-child a{border-bottom:0}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .wrap{width:min(1160px,100% - 2rem)}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+  .hero-stats li{padding:.7rem .6rem}
+  .hero-stats strong{font-size:1.3rem}
+  .hero-stats span{font-size:.74rem}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .works-bar{align-items:stretch}
+  .search-field{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">九一麻花mv</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#works">作品合集</a></li>
+        <li><a href="#making">制作解析</a></li>
+        <li><a href="#crew">创作团队</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">原创音乐影像厂牌</p>
+      <h1>九一麻花mv：用影像放大每一段旋律</h1>
+      <p class="lead">九一麻花mv 成立于 2019 年，专注原创音乐 MV、城市叙事短片与现场记录。我们相信一首歌的画面感不该被仓促的镜头消耗，因此坚持分镜先行、实景拍摄、同期收音与后期一体完成，让每一支九一麻花mv 都值得被反复观看。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览作品合集</a>
+        <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>120+</strong><span>已发布 MV</span></li>
+        <li><strong>38</strong><span>合作音乐人</span></li>
+        <li><strong>9</strong><span>城市实景拍摄</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">品牌故事</p>
+        <h2>九一麻花mv 如何把一首歌拍成一支短片</h2>
+        <p class="sub">从排练室里的一台相机，到今天覆盖全国九个城市的拍摄网络。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-media">
+          <img src="https://picsum.photos/seed/mahua-studio/960/720" alt="九一麻花mv 制作团队在摄影棚内调试灯光与摄影机" loading="lazy" width="960" height="720">
+          <figcaption>开机前期：九一麻花mv 团队在棚内完成三轮灯光与色温测试。</figcaption>
+        </figure>
+        <div class="about-text">
+          <p>九一麻花mv 最初是一支六人小队，在排练室里用一台相机记录乐队的现场。随着拆词、分镜、调色等环节逐步标准化，我们形成了今天的做法：先由导演与音乐人共同拆解歌词与段落，再决定是否使用叙事，最后才进入实拍。这个顺序看起来慢，却能避免镜头与情绪错位。</p>
+          <p>九一麻花mv 的影像风格以冷调为主，但不拒绝暖光。我们更在意画面里有没有真实的人：地铁口 waiting 的身影、排练室墙角的水渍、演出结束后空掉的塑料凳，这些细节比任何特效都更能托住一首歌的重量。</p>
+          <h3>我们坚持的四件事</h3>
+          <ul class="about-list">
+            <li><strong>先听后拍：</strong>每支九一麻花mv 在开拍前至少完成三次完整的听音会议。</li>
+            <li><strong>实景优先：</strong>能用真实街道解决的画面，不搭建布景。</li>
+            <li><strong>同期收音：</strong>现场演奏片段保留原始声轨，减少对口型痕迹。</li>
+            <li><strong>一镜到底的勇气：</strong>每支作品至少保留一个不剪辑的长镜头。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">作品合集</p>
+        <h2>九一麻花mv 最新作品与精选回顾</h2>
+        <p class="sub">按类型筛选，或直接搜索作品名称与关键词，找到你想看的那一支。</p>
+      </div>
+
+      <div class="works-bar">
+        <div class="filters" role="group" aria-label="作品分类筛选">
+          <button class="filter-tab is-active" type="button" data-filter="全部">全部</button>
+          <button class="filter-tab" type="button" data-filter="音乐MV">音乐MV</button>
+          <button class="filter-tab" type="button" data-filter="城市短片">城市短片</button>
+          <button class="filter-tab" type="button" data-filter="现场记录">现场记录</button>
+        </div>
+        <label class="search-field" for="workSearch">
+          <span class="sr-only">搜索九一麻花mv 作品</span>
+          <input id="workSearch" type="search" placeholder="搜索作品名称或关键词，如：晚风、现场" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-tag="音乐MV 城市短片">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv01/800/560" alt="九一麻花mv《晚风穿过站台》封面，主角在城市站台逆光站立" loading="lazy" width="800" height="560">
+          </div>
+          <div class="work-body">
+            <span class="tag">音乐MV</span>
+            <h3>《晚风穿过站台》</h3>
+            <p>关于告别与启程的一首歌，拍摄于凌晨四点的旧站台，全片仅用两支镜头完成。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《晚风穿过站台》点赞">赞 <span class="count">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="音乐MV">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv02/800/560" alt="九一麻花mv《余温》封面，歌手在暖色灯串下弹唱" loading="lazy" width="800" height="560">
+          </div>
+          <div class="work-body">
+            <span class="tag">音乐MV</span>
+            <h3>《余温》</h3>
+            <p>一支关于记忆留存的旋律，暖色调与胶片颗粒感贯穿始终，副歌段落为长镜头。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《余温》点赞">赞 <span class="count">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="城市短片">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv03/800/560" alt="九一麻花mv《九点零一》封面，夜晚城市街口的行人剪影" loading="lazy" width="800" height="560">
+          </div>
+          <div class="work-body">
+            <span class="tag">城市短片</span>
+            <h3>《九点零一》</h3>
+            <p>十二分钟的城市夜行记录，镜头跟随一位下班的调音师穿过三条街。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《九点零一》点赞">赞 <span class="count">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="现场记录">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv04/800/560" alt="九一麻花mv《回声练习》封面，乐队在排练室现场演奏" loading="lazy" width="800" height="560">
+          </div>
+          <div class="work-body">
+            <span class="tag">现场记录</span>
+            <h3>《回声练习》</h3>
+            <p>保留全部同期声的排练现场记录，收录了同一段落的三次不同处理。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《回声练习》点赞">赞 <span class="count">85</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="音乐MV 城市短片">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv05/800/560" alt="九一麻花mv《霓虹以南》封面，霓虹灯下的雨夜街道" loading="lazy" width="800" height="560">
+          </div>
+          <div class="work-body">
+            <span class="tag">音乐MV</span>
+            <h3>《霓虹以南》</h3>
+            <p>全程雨夜实拍，霓虹反射成为主要光源，色彩层次由现场灯具完成。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《霓虹以南》点赞">赞 <span class="count">143</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="现场记录">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mv06/800/560" alt="九一麻花mv《排练室第 38 天》封面，堆满乐器与线材的房间" loading="lazy" width="800" height="560">
+          </div>
+          <div class="work-body">
+            <span class="tag">现场记录</span>
+            <h3>《排练室第 38 天》</h3>
+            <p>连续三十八天的排练日记剪成一支短片，见证了编曲从草稿到成品的过程。</p>
+            <div class="work-actions">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《排练室第 38 天》点赞">赞 <span class="count">61</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的九一麻花mv 作品，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <section class="section making" id="making">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">制作解析</p>
+        <h2>一支九一麻花mv 的四道工序</h2>
+        <p class="sub">从第一遍听歌到最终调色，每个环节都有明确的交付标准。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">01</span>
+          <h3>聆听与拆词</h3>
+          <p>把歌曲切成情绪段落，标出适合放入故事或意象的位置，避免画面抢走旋律的重心。</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h3>分镜与选景</h3>
+          <p>先画镜头草图再定景，同步核算预算与拍摄周期，九一麻花mv 的每个场景都有替代方案。</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h3>实拍与同期声</h3>
+          <p>现场演奏段落保留原始声轨，演员与乐手同步出镜，减少后期对口型的违和感。</p>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <h3>调色与混音</h3>
+          <p>影像与音频同步交付，统一色温与响度标准，确保在不同设备上都有稳定观感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="crew">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">创作团队</p>
+        <h2>站在镜头后面的那些人</h2>
+        <p class="sub">九一麻花mv 采用固定核心加项目制协作的方式，确保风格连贯。</p>
+      </div>
+      <div class="crew-grid">
+        <div class="crew-card">
+          <img src="https://picsum.photos/seed/crew1/200/200" alt="九一麻花mv 导演林知远的工作照" loading="lazy" width="200" height="200">
+          <h3>林知远</h3>
+          <span class="crew-role">导演 / 分镜</span>
+          <p>擅长在有限场景中完成叙事闭环，负责九一麻花mv 全部作品的分镜终稿。</p>
+        </div>
+        <div class="crew-card">
+          <img src="https://picsum.photos/seed/crew2/200/200" alt="九一麻花mv 摄影指导苏禾的工作照" loading="lazy" width="200" height="200">
+          <h3>苏禾</h3>
+          <span class="crew-role">摄影指导</span>
+          <p>偏爱自然光与反射光，主导了《霓虹以南》的雨夜拍摄方案。</p>
+        </div>
+        <div class="crew-card">
+          <img src="https://picsum.photos/seed/crew3/200/200" alt="九一麻花mv 声音设计周砚的工作照" loading="lazy" width="200" height="200">
+          <h3>周砚</h3>
+          <span class="crew-role">声音设计</span>
+          <p>负责同期声采集与混音，坚持让人声与环境声保持呼吸关系。</p>
+        </div>
+        <div class="crew-card">
+          <img src="https://picsum.photos/seed/crew4/200/200" alt="九一麻花mv 制片统筹何雨的工作照" loading="lazy" width="200" height="200">
+          <h3>何雨</h3>
+          <span class="crew-role">制片统筹</span>
+          <p>管理拍摄排期与场地协调，让九一麻花mv 的项目始终按节点推进。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">最新资讯</p>
+        <h2>九一麻花mv 近期动态</h2>
+        <p class="sub">作品上线、合作进展与开放征集，都会在这里同步。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <div>
+            <h3>九一麻花mv 年度作品回顾展上线</h3>
+            <p>二十支过往作品完成 4K 重制，新增导演评论音轨与分镜手稿对照页面。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026-09-30</span>
+          <div>
+            <h3>《霓虹以南》完成全部雨夜实拍</h3>
+            <p>与独立乐队合作，连续七个夜晚在三条街道完成取景，未使用任何棚内补光。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026-07-12</span>
+          <div>
+            <h3>九一麻花mv 开放年度投稿通道</h3>
+            <p>面向音乐人与乐队征集待拍歌曲，入选作品将获得完整的拍摄与后期支持。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026-05-06</span>
+          <div>
+            <h3>《回声练习》同步声录制方法公开</h3>
+            <p>制作团队整理了排练室同期收音的设备清单与摆位图，供同行参考。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于九一麻花mv 你想知道的</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">九一麻花mv 是什么？</button>
+          <div class="faq-a">
+            <p class="faq-a-inner">九一麻花mv 是一支专注原创音乐影像的创作团队，业务覆盖音乐 MV、城市叙事短片与现场记录三个方向，作品以实景拍摄与同期收音为主要特色。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何申请与九一麻花mv 合作拍摄？</button>
+          <div class="faq-a">
+            <p class="faq-a-inner">在投稿通道开放期间提交歌曲小样、创作意图与可拍摄时间，团队会在一周内回复是否进入听音会议环节。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一支作品的平均制作周期是多久？</button>
+          <div class="faq-a">
+            <p class="faq-a-inner">从听音会议到成片交付通常需要四到六周，其中分镜与选景占两周，实拍集中在两到三天，后期调色与混音约一周。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄预算主要花在哪些环节？</button>
+          <div class="faq-a">
+            <p class="faq-a-inner">预算集中在场地协调、器材租赁与后期调色三项，团队会在分镜阶段给出两套成本方案供音乐人选择。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一麻花mv 的作品在哪里可以看到？</button>
+          <div class="faq-a">
+            <p class="faq-a-inner">全部作品会在官网作品合集页同步更新，同时会上传至主流视频平台，部分作品附带幕后解析内容。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="#top">九一麻花mv</a>
+        <p>九一麻花mv 是一支专注原创音乐影像的创作团队，用实景、同期声与克制的镜头语言，把旋律变成可以重看的画面。</p>
+      </div>
+      <div class="footer-col">
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#making">制作解析</a></li>
+          <li><a href="#crew">创作团队</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>作品分类</h3>
+        <ul>
+          <li><a href="#works">九一麻花mv 音乐MV</a></li>
+          <li><a href="#works">城市叙事短片</a></li>
+          <li><a href="#works">排练现场记录</a></li>
+          <li><a href="#news">年度回顾展</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一麻花mv 官方站点 · 保留所有权利</span>
+      <button class="copy-btn" id="copyLink" type="button">复制本站链接</button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* 作品标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.filter-tab'));
+  var search = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.dataset.tag || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = activeFilter === '全部' || tag.indexOf(activeFilter) > -1;
+      var okQuery = !q || text.indexOf(q) > -1;
+      var show = okTag && okQuery;
+      card.classList.toggle('is-hidden', !show);
+      if(show){ shown++; }
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('is-active'); });
+      tab.classList.add('is-active');
+      activeFilter = tab.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('is-on');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('本站链接已复制到剪贴板');
+      }catch(e){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function syncTopBtn(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', syncTopBtn, {passive:true});
+  syncTopBtn();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
